@@ -51,6 +51,7 @@ Depending on where your model came from there are some special vertex data attri
 ![image](https://user-images.githubusercontent.com/46613923/228021620-b973da45-b6ae-4e77-a26d-0b0224077f1c.png)
 
 ***
+## Once you've gone through and made sure all this has been done to your model, you're ready to move on to the next step
 
 
 
